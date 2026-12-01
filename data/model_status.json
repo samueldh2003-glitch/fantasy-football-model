@@ -1,8 +1,8 @@
 {
   "status": "ready",
   "modelVersion": "0.3.2",
-  "generatedAt": "2026-11-23T23:29:47Z",
-  "players": 610,
+  "generatedAt": "2026-12-01T01:22:04Z",
+  "players": 611,
   "validation": [
     {
       "position": "QB",
@@ -14,13 +14,13 @@
       "position": "RB",
       "holdout_season": 2024,
       "n": 81,
-      "mae_ppg": 2.57
+      "mae_ppg": 2.584
     },
     {
       "position": "WR",
       "holdout_season": 2024,
       "n": 148,
-      "mae_ppg": 2.327
+      "mae_ppg": 2.33
     },
     {
       "position": "TE",
