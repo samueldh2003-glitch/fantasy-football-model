@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "modelVersion": "0.3.2",
-  "generatedAt": "2026-12-15T09:36:48Z",
+  "generatedAt": "2026-12-21T20:52:51Z",
   "source": "nflverse",
   "sourceCoverage": "2012-2025",
   "projectionSeason": 2026,
@@ -5548,7 +5548,7 @@
       "ceilingNonPPR": 126.9,
       "healthyAssumption": true,
       "modelRankPPR": 324,
-      "modelRankNonPPR": 502
+      "modelRankNonPPR": 503
     },
     {
       "playerId": "00-0039356",
@@ -6653,7 +6653,7 @@
       "ceilingNonPPR": 104.2,
       "healthyAssumption": true,
       "modelRankPPR": 389,
-      "modelRankNonPPR": 510
+      "modelRankNonPPR": 511
     },
     {
       "playerId": "00-0040563",
@@ -6755,7 +6755,7 @@
       "ceilingNonPPR": 105.4,
       "healthyAssumption": true,
       "modelRankPPR": 395,
-      "modelRankNonPPR": 493
+      "modelRankNonPPR": 494
     },
     {
       "playerId": "00-0033757",
@@ -6789,7 +6789,7 @@
       "ceilingNonPPR": 87.5,
       "healthyAssumption": true,
       "modelRankPPR": 397,
-      "modelRankNonPPR": 511
+      "modelRankNonPPR": 512
     },
     {
       "playerId": "00-0039884",
@@ -6976,7 +6976,7 @@
       "ceilingNonPPR": 96.4,
       "healthyAssumption": true,
       "modelRankPPR": 408,
-      "modelRankNonPPR": 495
+      "modelRankNonPPR": 496
     },
     {
       "playerId": "00-0033891",
@@ -7503,7 +7503,7 @@
       "ceilingNonPPR": 83.9,
       "healthyAssumption": true,
       "modelRankPPR": 439,
-      "modelRankNonPPR": 507
+      "modelRankNonPPR": 508
     },
     {
       "playerId": "00-0039603",
@@ -7571,7 +7571,7 @@
       "ceilingNonPPR": 86.0,
       "healthyAssumption": true,
       "modelRankPPR": 443,
-      "modelRankNonPPR": 491
+      "modelRankNonPPR": 492
     },
     {
       "playerId": "00-0038394",
@@ -7758,7 +7758,7 @@
       "ceilingNonPPR": 93.4,
       "healthyAssumption": true,
       "modelRankPPR": 454,
-      "modelRankNonPPR": 512
+      "modelRankNonPPR": 513
     },
     {
       "playerId": "00-0039359",
@@ -8523,7 +8523,7 @@
       "ceilingNonPPR": 115.8,
       "healthyAssumption": true,
       "modelRankPPR": 499,
-      "modelRankNonPPR": 488
+      "modelRankNonPPR": 489
     },
     {
       "playerId": "00-0038409",
@@ -8880,7 +8880,7 @@
       "ceilingNonPPR": 94.0,
       "healthyAssumption": true,
       "modelRankPPR": 520,
-      "modelRankNonPPR": 505
+      "modelRankNonPPR": 506
     },
     {
       "playerId": "00-0039648",
@@ -8897,7 +8897,7 @@
       "ceilingNonPPR": 95.1,
       "healthyAssumption": true,
       "modelRankPPR": 521,
-      "modelRankNonPPR": 496
+      "modelRankNonPPR": 497
     },
     {
       "playerId": "00-0036741",
@@ -8931,7 +8931,7 @@
       "ceilingNonPPR": 111.5,
       "healthyAssumption": true,
       "modelRankPPR": 523,
-      "modelRankNonPPR": 489
+      "modelRankNonPPR": 490
     },
     {
       "playerId": "00-0037617",
@@ -8948,7 +8948,7 @@
       "ceilingNonPPR": 131.4,
       "healthyAssumption": true,
       "modelRankPPR": 524,
-      "modelRankNonPPR": 501
+      "modelRankNonPPR": 502
     },
     {
       "playerId": "00-0037348",
@@ -9101,7 +9101,7 @@
       "ceilingNonPPR": 130.1,
       "healthyAssumption": true,
       "modelRankPPR": 533,
-      "modelRankNonPPR": 486
+      "modelRankNonPPR": 487
     },
     {
       "playerId": "00-0036497",
@@ -9186,7 +9186,7 @@
       "ceilingNonPPR": 118.1,
       "healthyAssumption": true,
       "modelRankPPR": 538,
-      "modelRankNonPPR": 497
+      "modelRankNonPPR": 498
     },
     {
       "playerId": "00-0037654",
@@ -9444,6 +9444,23 @@
       "modelRankNonPPR": 481
     },
     {
+      "playerId": "00-0038590",
+      "name": "Justin Shorter",
+      "position": "WR",
+      "team": "LV",
+      "projectionPPR": 31.8,
+      "ppgPPR": 1.87,
+      "floorPPR": 0.8,
+      "ceilingPPR": 120.9,
+      "projectionNonPPR": 31.8,
+      "ppgNonPPR": 1.87,
+      "floorNonPPR": 0.8,
+      "ceilingNonPPR": 120.9,
+      "healthyAssumption": true,
+      "modelRankPPR": 554,
+      "modelRankNonPPR": 486
+    },
+    {
       "playerId": "00-0038576",
       "name": "Charlie Jones",
       "position": "WR",
@@ -9457,8 +9474,8 @@
       "floorNonPPR": 0.8,
       "ceilingNonPPR": 115.3,
       "healthyAssumption": true,
-      "modelRankPPR": 554,
-      "modelRankNonPPR": 487
+      "modelRankPPR": 555,
+      "modelRankNonPPR": 488
     },
     {
       "playerId": "00-0039686",
@@ -9474,7 +9491,7 @@
       "floorNonPPR": 6.6,
       "ceilingNonPPR": 97.9,
       "healthyAssumption": true,
-      "modelRankPPR": 555,
+      "modelRankPPR": 556,
       "modelRankNonPPR": 514
     },
     {
@@ -9491,7 +9508,7 @@
       "floorNonPPR": 5.4,
       "ceilingNonPPR": 97.0,
       "healthyAssumption": true,
-      "modelRankPPR": 556,
+      "modelRankPPR": 557,
       "modelRankNonPPR": 528
     },
     {
@@ -9508,8 +9525,8 @@
       "floorNonPPR": 9.2,
       "ceilingNonPPR": 151.6,
       "healthyAssumption": true,
-      "modelRankPPR": 557,
-      "modelRankNonPPR": 490
+      "modelRankPPR": 558,
+      "modelRankNonPPR": 491
     },
     {
       "playerId": "00-0037120",
@@ -9525,7 +9542,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 128.9,
       "healthyAssumption": true,
-      "modelRankPPR": 558,
+      "modelRankPPR": 559,
       "modelRankNonPPR": 523
     },
     {
@@ -9542,7 +9559,7 @@
       "floorNonPPR": 1.2,
       "ceilingNonPPR": 92.8,
       "healthyAssumption": true,
-      "modelRankPPR": 559,
+      "modelRankPPR": 560,
       "modelRankNonPPR": 561
     },
     {
@@ -9559,8 +9576,8 @@
       "floorNonPPR": 7.5,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 560,
-      "modelRankNonPPR": 492
+      "modelRankPPR": 561,
+      "modelRankNonPPR": 493
     },
     {
       "playerId": "00-0034419",
@@ -9576,7 +9593,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 85.9,
       "healthyAssumption": true,
-      "modelRankPPR": 561,
+      "modelRankPPR": 562,
       "modelRankNonPPR": 607
     },
     {
@@ -9593,8 +9610,8 @@
       "floorNonPPR": 8.6,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 562,
-      "modelRankNonPPR": 494
+      "modelRankPPR": 563,
+      "modelRankNonPPR": 495
     },
     {
       "playerId": "00-0036862",
@@ -9610,7 +9627,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 109.1,
       "healthyAssumption": true,
-      "modelRankPPR": 563,
+      "modelRankPPR": 564,
       "modelRankNonPPR": 537
     },
     {
@@ -9627,8 +9644,8 @@
       "floorNonPPR": 6.1,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 564,
-      "modelRankNonPPR": 498
+      "modelRankPPR": 565,
+      "modelRankNonPPR": 499
     },
     {
       "playerId": "00-0038735",
@@ -9644,8 +9661,8 @@
       "floorNonPPR": 5.7,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 565,
-      "modelRankNonPPR": 499
+      "modelRankPPR": 566,
+      "modelRankNonPPR": 500
     },
     {
       "playerId": "00-0038456",
@@ -9661,8 +9678,8 @@
       "floorNonPPR": 5.0,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 566,
-      "modelRankNonPPR": 500
+      "modelRankPPR": 567,
+      "modelRankNonPPR": 501
     },
     {
       "playerId": "00-0039816",
@@ -9678,7 +9695,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 120.6,
       "healthyAssumption": true,
-      "modelRankPPR": 567,
+      "modelRankPPR": 568,
       "modelRankNonPPR": 531
     },
     {
@@ -9695,8 +9712,8 @@
       "floorNonPPR": 3.6,
       "ceilingNonPPR": 115.3,
       "healthyAssumption": true,
-      "modelRankPPR": 568,
-      "modelRankNonPPR": 503
+      "modelRankPPR": 569,
+      "modelRankNonPPR": 504
     },
     {
       "playerId": "00-0038643",
@@ -9712,8 +9729,8 @@
       "floorNonPPR": 6.0,
       "ceilingNonPPR": 101.3,
       "healthyAssumption": true,
-      "modelRankPPR": 569,
-      "modelRankNonPPR": 504
+      "modelRankPPR": 570,
+      "modelRankNonPPR": 505
     },
     {
       "playerId": "00-0034418",
@@ -9729,7 +9746,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 101.2,
       "healthyAssumption": true,
-      "modelRankPPR": 570,
+      "modelRankPPR": 571,
       "modelRankNonPPR": 592
     },
     {
@@ -9746,7 +9763,7 @@
       "floorNonPPR": 0,
       "ceilingNonPPR": 114.4,
       "healthyAssumption": true,
-      "modelRankPPR": 571,
+      "modelRankPPR": 572,
       "modelRankNonPPR": 526
     },
     {
@@ -9763,7 +9780,7 @@
       "floorNonPPR": 8.8,
       "ceilingNonPPR": 98.6,
       "healthyAssumption": true,
-      "modelRankPPR": 572,
+      "modelRankPPR": 573,
       "modelRankNonPPR": 541
     },
     {
@@ -9780,8 +9797,8 @@
       "floorNonPPR": 2.1,
       "ceilingNonPPR": 115.3,
       "healthyAssumption": true,
-      "modelRankPPR": 573,
-      "modelRankNonPPR": 506
+      "modelRankPPR": 574,
+      "modelRankNonPPR": 507
     },
     {
       "playerId": "00-0035021",
@@ -9797,7 +9814,7 @@
       "floorNonPPR": 5.1,
       "ceilingNonPPR": 108.7,
       "healthyAssumption": true,
-      "modelRankPPR": 574,
+      "modelRankPPR": 575,
       "modelRankNonPPR": 564
     },
     {
@@ -9814,7 +9831,7 @@
       "floorNonPPR": 0.3,
       "ceilingNonPPR": 109.7,
       "healthyAssumption": true,
-      "modelRankPPR": 575,
+      "modelRankPPR": 576,
       "modelRankNonPPR": 557
     },
     {
@@ -9831,8 +9848,8 @@
       "floorNonPPR": 2.1,
       "ceilingNonPPR": 115.3,
       "healthyAssumption": true,
-      "modelRankPPR": 576,
-      "modelRankNonPPR": 508
+      "modelRankPPR": 577,
+      "modelRankNonPPR": 509
     },
     {
       "playerId": "00-0035567",
@@ -9848,25 +9865,8 @@
       "floorNonPPR": 3.4,
       "ceilingNonPPR": 137.9,
       "healthyAssumption": true,
-      "modelRankPPR": 577,
-      "modelRankNonPPR": 509
-    },
-    {
-      "playerId": "00-0038590",
-      "name": "Justin Shorter",
-      "position": "TE",
-      "team": "LV",
-      "projectionPPR": 28.2,
-      "ppgPPR": 1.66,
-      "floorPPR": 5.4,
-      "ceilingPPR": 101.3,
-      "projectionNonPPR": 28.2,
-      "ppgNonPPR": 1.66,
-      "floorNonPPR": 5.4,
-      "ceilingNonPPR": 101.3,
-      "healthyAssumption": true,
       "modelRankPPR": 578,
-      "modelRankNonPPR": 513
+      "modelRankNonPPR": 510
     },
     {
       "playerId": "00-0037745",
